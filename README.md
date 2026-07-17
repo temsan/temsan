@@ -92,15 +92,22 @@ I enjoy turning ambiguous business problems into working software — from legac
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="" width="100%" height="4" />
 </div>
 
-## Featured Project
+## Featured Projects
+
+**Oracul Analysis Engine** — RAG platform for Telegram data analysis: user profiling, channel analytics, career analytics. LangChain-based multi-agent pipelines, multimodal analysis (text + voice + images), 10K+ users, 64K+ messages processed. Integrates OpenAI, Claude and Gemini through FastAPI.
 
 <div align="center">
-  <a href="https://github.com/temsan/oracul">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=temsan&repo=oracul&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=3B82F6&hide_border=true" height="140" alt="oracul" />
+  <a href="https://github.com/temsan/drill_assistant">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=temsan&repo=drill_assistant&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=3B82F6&hide_border=true" height="140" alt="drill_assistant" />
+  </a>
+  <a href="https://github.com/temsan/PigWeight">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=temsan&repo=PigWeight&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=3B82F6&hide_border=true" height="140" alt="PigWeight" />
   </a>
 </div>
 
-**Oracul Analysis Engine** — RAG platform for Telegram data analysis: user profiling, channel analytics, career analytics. LangChain-based multi-agent pipelines, multimodal analysis (text + voice + images), 10K+ users, 64K+ messages processed. Integrates OpenAI, Claude and Gemini through FastAPI.
+**drill_assistant** — AI sales assistant for the drilling equipment industry. Structured prompt engineering: system prompt, knowledge base, dialogue flow design — a practical case of turning a domain expert's knowledge into a working conversational agent.
+
+**PigWeight** — computer vision system for automated livestock weight estimation. Python backend with API/model layers, applying CV to a real industrial measurement problem.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="" width="100%" height="4" />
@@ -109,8 +116,8 @@ I enjoy turning ambiguous business problems into working software — from legac
 ## GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=temsan&show_icons=true&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=3B82F6&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=temsan&layout=compact&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=temsan&show_icons=true&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&icon_color=3B82F6&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=temsan&layout=compact&theme=transparent&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1&hide_border=true" height="165" alt="Top languages" />
 </div>
 
 <div align="center">
@@ -157,7 +164,7 @@ I enjoy turning ambiguous business problems into working software — from legac
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=temsan&label=Profile%20views&color=3B82F6&style=flat-square" alt="Profile views" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=temsan.temsan&left_color=555555&right_color=3B82F6" alt="Profile views" />
   <br><br>
   <sub>18 years in software · from ERP automation to production AI agents</sub>
 </div>
